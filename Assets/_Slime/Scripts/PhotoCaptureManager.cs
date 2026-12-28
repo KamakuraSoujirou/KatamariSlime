@@ -113,6 +113,7 @@ public class PhotoCaptureManager : MonoBehaviour
 
             // RawImageにセットして表示
             rawImage.texture = tex;
+
         }
     }
 }

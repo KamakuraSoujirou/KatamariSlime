@@ -1546,7 +1546,7 @@ AnimationClip:
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
   m_Events:
-  - time: 5.65
+  - time: 6.516667
     functionName: SafeDestroy
     data: 
     objectReferenceParameter: {fileID: 3150327852912457425, guid: 99d9dde997c98c34db2045c40fb7edf4, type: 3}
